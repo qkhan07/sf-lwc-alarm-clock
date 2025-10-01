@@ -1,0 +1,48 @@
+{
+  "appPageId" : "5bd81d58-7349-44de-989f-85300be035cc",
+  "componentName" : "siteforce:sldsOneColLayout",
+  "dataProviders" : [ ],
+  "id" : "07884d21-f338-4741-857a-9730e2bec49b",
+  "label" : "Home",
+  "regions" : [ {
+    "id" : "80ab56e4-be6d-4f35-96ac-b50690f08c22",
+    "regionName" : "header",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : {
+        "surveyName" : "employee_survey"
+      },
+      "componentName" : "forceCommunity:surveyCommunity",
+      "id" : "819ca6f0-b6e3-4782-95eb-d6c798abbbb3",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "a5d857e8-169b-429f-8b1a-953826088eae",
+    "regionName" : "content",
+    "type" : "region"
+  }, {
+    "id" : "23ee83b8-a1c7-400d-83b8-aba1cf9498af",
+    "regionName" : "footer",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : {
+        "customHeadTags" : "",
+        "description" : "",
+        "title" : "Survey"
+      },
+      "componentName" : "forceCommunity:seoAssistant",
+      "id" : "0129e6a5-362b-4dc0-b1ce-5ee9ad6949eb",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "45f1fcc2-6c32-42b2-b5f6-23fc161ab5e4",
+    "regionName" : "sfdcHiddenRegion",
+    "type" : "region"
+  } ],
+  "themeLayoutType" : "Inner",
+  "type" : "view",
+  "viewType" : "home"
+}
